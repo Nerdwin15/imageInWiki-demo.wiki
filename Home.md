@@ -1,5 +1,3 @@
 Welcome to the imageInWiki wiki!
 
-This is a sample page that will have a repo-hosted image in it!
-
-![Smiley face!](smiley.png)
+[View the sample page here!](https://github.com/Nerdwin15/imageInWiki-demo/wiki/Sample-Page)
